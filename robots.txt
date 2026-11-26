@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://sniper92-hue.github.io/football-guru/sitemap.xml

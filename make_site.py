@@ -50,7 +50,7 @@ def icon(path="docs/favicon.png", ico="docs/favicon.ico", logo="icon.png"):
     """The little picture Google shows beside the result: your own icon.png if you put one next to this file (square, 192x192 or bigger), else a plain green 'FG' badge."""
     from PIL import Image, ImageDraw, ImageFont
     if pathlib.Path(logo).exists():
-        im = Image.open(logo).convert("RGBA").resize((192, 192))
+        im = Image.open(logo).convert("RGBA").resize((192, 192), Image.LANCZOS)
     else:
         im = Image.new("RGBA", (192, 192), (0, 0, 0, 0))
         dr = ImageDraw.Draw(im)
